@@ -1,0 +1,96 @@
+# Hospital ETL Project
+
+## Project Overview
+This project implements an ETL (Extract, Transform, Load) pipeline for hospital data.
+
+The pipeline:
+- Extracts data from CSV files.
+- Cleans and transforms the data.
+- Loads the transformed data into a MySQL database.
+- Generates analytical reports in CSV format.
+
+## Project Structure
+
+Hospital_ETL_Project/
+│
+├── Data/
+├── Reports/
+├── Scripts/
+│   ├── extract.py
+│   ├── transform.py
+│   ├── load.py
+│   ├── etl.py
+│   └── report.py
+│
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+└── README.md
+
+## Technologies Used
+
+- Python
+- Pandas
+- SQLAlchemy
+- PyMySQL
+- MySQL
+- Docker
+
+## ETL Workflow
+
+CSV Files
+→ Extract
+→ Transform
+→ Load into MySQL
+→ Generate Reports
+
+## Reports Generated
+
+1. Daily Patient Visits
+2. Total Revenue
+3. Revenue by Branch
+4. Most Common Diagnoses
+5. Patients per Branch
+
+Reports are saved in the Reports folder.
+
+## How to Run
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the ETL pipeline:
+
+```bash
+python Scripts/etl.py
+```
+
+Generate reports:
+
+```bash
+python Scripts/report.py
+```
+
+## Docker
+
+Build the Docker image:
+
+```bash
+docker build -t hospital-etl .
+```
+
+Run the Docker container:
+
+```bash
+docker run hospital-etl
+```
+
+## Author
+
+Name: Jyoshna
+
+Project:
+Hospital ETL Project
